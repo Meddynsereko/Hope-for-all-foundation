@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[Org Name] - Feeding & Clothing 107 Kids Daily</title>
+<style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', sans-serif;}
+  body {color:#222; line-height:1.6;}
+  header {
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    color:white; text-align:center; padding:80px 20px;
+  }
+  header h1 {font-size:2.5rem; margin-bottom:10px;}
+  header p {font-size:1.2rem; opacity:0.9;}
+  .btn {
+    display:inline-block; margin-top:20px; padding:12px 28px;
+    background:white; color:#2E7D32; text-decoration:none; font-weight:bold;
+    border-radius:30px; transition:0.3s;
+  }
+  .btn:hover {transform:scale(1.05);}
+  section {padding:60px 20px; max-width:1000px; margin:auto;}
+  .grid {
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:30px; margin-top:30px;
+  }
+  .card {
+    background:#f5f5f5; padding:30px; border-radius:12px; text-align:center;
+  }
+  .card h3 {margin-bottom:10px; color:#2E7D32;}
+  footer {background:#222; color:white; text-align:center; padding:30px 20px;}
+  @media(max-width:600px){ header h1{font-size:2rem;} }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>[Org Name]</h1>
+  <p>Feeding, clothing, and caring for 107 kids — every single day</p>
+  <a href="#donate" class="btn">Donate Now</a>
+  <a href="#volunteer" class="btn" style="background:transparent; border:2px solid white; color:white; margin-left:10px;">Volunteer</a>
+</header>
+
+<section>
+  <h2>Our Mission</h2>
+  <p>107 kids wake up knowing one thing for sure: today there will be a meal and care waiting for them. We don’t fix everything, but we make sure hunger and cold aren’t the reason they fall behind.</p>
+  
+  <div class="grid">
+    <div class="card">
+      <h3>Daily Meals</h3>
+      <p>Hot, nutritious meals served 7 days a week. No kid goes to bed hungry on our watch.</p>
+    </div>
+    <div class="card">
+      <h3>Clothes & Care</h3>
+      <p>Clean clothes, warm jackets, and dignity. Because every child deserves to walk tall.</p>
+    </div>
+    <div class="card">
+      <h3>Community</h3>
+      <p>We’re building more than a charity. We’re building a family that shows up.</p>
+    </div>
+  </div>
+</section>
+
+<section id="donate" style="background:#f9f9f9; text-align:center;">
+  <h2>Help Us Keep The Promise</h2>
+  <p>$2 feeds a child for a day. $25 feeds them for 2 weeks.</p>
+  <a href="#" class="btn" style="background:#4CAF50; color:white;">Donate via Stripe/PayPal</a>
+  <p style="margin-top:15px; font-size:0.9rem;">100% of donations go directly to meals and supplies</p>
+</section>
+
+<section id="volunteer">
+  <h2>Join Us</h2>
+  <p>We need hands, time, and hearts. Volunteer for a meal drive, help sort clothes, or spread the word.</p>
+  <a href="mailto:your@email.com" class="btn" style="background:#4CAF50; color:white;">Get In Touch</a>
+</section>
+
+<footer>
+  <p>© 2026 [Org Name]. Built with love for 107 kids.</p>
+  <p>Contact: your@email.com | Location: [Your City]</p>
+</footer>
+
+</body>
+</html>
